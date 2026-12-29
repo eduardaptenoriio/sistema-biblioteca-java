@@ -1,6 +1,6 @@
 # Sistema de Biblioteca
 
-Aplicação desktop para gerenciar livros, usuários, reservas e empréstimos de uma biblioteca. Projeto que desenvolvi como projeto final de um bimestre no segundo ano do curso técnico em Desenvolvimento de Sistemas (IFAL).
+Aplicação desktop para gerenciar livros, usuários, reservas e empréstimos de uma biblioteca. Desenvolvi este projeto como trabalho final de um bimestre na matéria de Programação Orientada a Objetos, no segundo ano do curso técnico em Desenvolvimento de Sistemas (IFAL), e obtive nota máxima.
 
 ## Funcionalidades
 
